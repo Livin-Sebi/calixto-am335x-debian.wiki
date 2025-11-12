@@ -6,10 +6,10 @@
 
 >Download the image file based on your requirement
 
-   | `Debian` | Os Type | Image | 
-   | :--- | :--- | :--- |
-   | `Debian 13` | Os Lite  |[am335x_debian13_os_lite.img](url)|
-   |             | Os Full  | File_Link          |
+| Debian | Os Type | Image |
+|---------|------|-------------|
+| **Debian 13** | OS Lite | [am335x_debian13_os_lite.img](url)|
+|               | OS Full |  |
 
 ## 2. Flash Using BalenaEtcher
 
