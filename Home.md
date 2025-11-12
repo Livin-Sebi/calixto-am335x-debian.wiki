@@ -8,7 +8,7 @@
 
 | Debian | Os Type | Image |
 |---------|------|-------------|
-| **Debian 13** | OS Lite | [am335x_debian13_os_lite.img](url)|
+| **Debian 13** | OS Lite | [am335x_debian13_os_lite.img](https://drive.google.com/file/d/1Qf5l23YbPI2PRUWCiVd01Ua6Hqp6kMSp/view?usp=sharing)|
 |               | OS Full |  |
 
 ## 2. Flash Using BalenaEtcher
