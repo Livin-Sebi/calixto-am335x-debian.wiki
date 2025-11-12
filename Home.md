@@ -6,9 +6,9 @@
 
 >Download the image file based on your requirement
 
-   | `Debian` | Os Type | File | 
+   | `Debian` | Os Type | Image | 
    | :--- | :--- | :--- |
-   | `Debian 13` | Os Lite  | File_Link          |
+   | `Debian 13` | Os Lite  |[am335x_debian13_os_lite.img](url)|
    |             | Os Full  | File_Link          |
 
 ## 2. Flash Using BalenaEtcher
@@ -19,7 +19,7 @@
 
 2. **Select Image File**
    - Click "Flash from file"
-   - Navigate to and select your downloaded `.img` file
+   - Navigate to and select your downloaded `Image` file
 
 3. **Select Target Drive**
    - Click "Select target"
